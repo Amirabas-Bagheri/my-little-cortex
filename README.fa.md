@@ -39,9 +39,30 @@
 
 **My Little Cortex رایگان است.** همهٔ بخش‌هایش بدون محدودیت باز است. فقط سرویس هوش مصنوعی کلید API خودت را می‌خواهد (پایین را ببین).
 
+## وصل کردن هوش مصنوعی
+
+My Little Cortex با سرویس هوش مصنوعی‌ای کار می‌کند که خودت انتخاب می‌کنی. آنجا یک کلید API بساز، بعد به **تنظیمات** برو، کنار آن سرویس **افزودن** را بزن، کلید را بچسبان و ذخیره کن. دکمهٔ **تست** نشان می‌دهد کلید کار می‌کند یا نه. می‌توانی چند سرویس اضافه کنی و هر وقت خواستی بینشان جابه‌جا شوی.
+
+| سرویس | مدل‌ها | هزینه | ساختن کلید |
+|---|---|---|---|
+| **OpenAI** | GPT | پولی، به اندازهٔ مصرف | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) |
+| **Anthropic** | Claude | پولی، به اندازهٔ مصرف | [platform.claude.com/keys/api-keys](https://platform.claude.com/keys/api-keys) |
+| **Groq** | مدل‌های آزاد مثل gpt-oss و Qwen | پلن رایگان با سقف در دقیقه و روز | [console.groq.com/keys](https://console.groq.com/keys) |
+| **AvalAI** | GPT، Claude و DeepSeek | پولی، پرداخت ریالی | [chat.avalai.ir](https://chat.avalai.ir/platform/api-keys) |
+| **Hormoz** | GPT، Claude و DeepSeek | پولی، پرداخت ریالی | [app.hormouz.net](https://app.hormouz.net/keys) |
+
+**با اشتراک ChatGPT یا Claude کار می‌کند؟** به‌تنهایی نه: همیشه کلید API لازم است و هزینهٔ API جدا حساب می‌شود.
+
+- **ChatGPT Plus و Claude Pro** اعتبار API ندارند.
+- بعضی اشتراک‌های بالاتر اعتبار ماهانهٔ API دارند که باید اول خودت فعالش کنی: [ChatGPT Pro و Business](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions) و [Claude Max، Ultra و Team](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans). شرایطشان ممکن است عوض شود.
+
+سرویس‌های OpenAI و Anthropic در همهٔ کشورها ارائه نمی‌شوند. **فقط می‌خواهی امتحانش کنی؟** با پلن رایگان Groq شروع کن؛ برای کارهای طولانی مدل‌های پولی قوی‌ترند.
+
+کلید API مثل رمز است: آن را به کسی نده و در عکس صفحه نشان نده.
+
 ## چطور استفاده کنم؟
 
-1. **کلید API اضافه کن.** به **تنظیمات** برو، یک سرویس انتخاب کن، **گرفتن کلید** را بزن، کلید را بچسبان و ذخیره کن. سرویس‌های پشتیبانی‌شده: AvalAI و Hormoz (پرداخت ریالی)، Anthropic، OpenAI و Groq. سرویس Groq پلن رایگان با سقف روزانه دارد و بقیه پولی‌اند.
+1. **کلید API اضافه کن**؛ روشش در بخش «وصل کردن هوش مصنوعی» هست.
 2. **مدل را** از منوی مدل انتخاب کن.
 3. اگر روی یک پروژه کار می‌کنی، **پوشهٔ پروژه** را انتخاب کن.
 4. **درخواستت را بنویس** و `Enter` را بزن. برای خط بعدی `Shift + Enter` بزن.

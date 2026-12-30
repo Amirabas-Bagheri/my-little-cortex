@@ -10,7 +10,7 @@
 
 </div>
 
-Tell it what you need in plain words, in Persian or English, and it does the work on your own computer. The program is free. The AI itself runs at a service of your choice and needs **your own API key**: AvalAI, Hormoz, Anthropic, OpenAI or Groq (Groq has a free plan with a daily limit).
+Tell it what you need in plain words, in Persian or English, and it does the work on your own computer. The program is free. The AI itself runs at a service of your choice and needs **your own API key**: OpenAI (GPT), Anthropic (Claude), Groq (with a free plan), AvalAI or Hormoz. [How to connect](#connect-your-ai).
 
 ## Beside your code in VS Code
 
@@ -49,13 +49,34 @@ Office, KiCad, Blender, SolidWorks and VS Code are not included. Each ability wo
 
 Automatic PCB routing uses the free program [Freerouting](https://github.com/freerouting/freerouting) (GPL-3.0). The first time you route a board, My Little Cortex asks for your permission and downloads it from its official page (22 MB). Without it, the board is made without routing.
 
-**My Little Cortex is free.** All parts are open, without a limit. Only the AI service needs your own API key (see below).
+**My Little Cortex is free.** All parts are open, without a limit. Only the AI service needs your own API key ([how to connect](#connect-your-ai)).
+
+## Connect your AI
+
+My Little Cortex works with the AI service you choose. Create an API key there, then open **Settings**, press **Add** next to the service, paste the key and save it. **Test** shows whether it works. You can add several services and switch between them at any time.
+
+| Service | Models | Cost | Create a key |
+|---|---|---|---|
+| **OpenAI** | GPT | Paid by usage | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) |
+| **Anthropic** | Claude | Paid by usage | [platform.claude.com/keys/api-keys](https://platform.claude.com/keys/api-keys) |
+| **Groq** | Open models such as gpt-oss and Qwen | Free plan with limits per minute and per day | [console.groq.com/keys](https://console.groq.com/keys) |
+| **AvalAI** | GPT, Claude, DeepSeek | Paid by usage, in Iranian rials | [chat.avalai.ir](https://chat.avalai.ir/platform/api-keys) |
+| **Hormoz** | GPT, Claude, DeepSeek | Paid by usage, in Iranian rials | [app.hormouz.net](https://app.hormouz.net/keys) |
+
+**Do ChatGPT and Claude subscriptions work?** Not by themselves: you always need an API key, and the API is billed separately.
+
+- **ChatGPT Plus and Claude Pro** do not include API credits.
+- Some larger plans include monthly API credits that you have to claim first: [ChatGPT Pro and Business](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), [Claude Max, Ultra and Team](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans). Their terms can change.
+
+OpenAI and Anthropic do not offer their services in every country. **Just want to try it?** Start with Groq's free plan; for longer tasks the paid models are stronger.
+
+Treat an API key like a password: never share it or post it in a screenshot.
 
 ![Night and day, Persian and English](images/night-and-day.png)
 
 ## How to use it
 
-1. **Add an API key.** Open **Settings**, choose a service, press **Get a key**, paste the key and save it. Supported services: AvalAI, Hormoz, Anthropic, OpenAI and Groq. Groq has a free plan with a daily limit; the others are paid.
+1. **Add an API key**, as described in [Connect your AI](#connect-your-ai).
 2. **Choose a model** from the model menu.
 3. **Choose a project folder** if you want to work on a project.
 4. **Write your request** and press `Enter`. `Shift + Enter` starts a new line.
