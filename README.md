@@ -88,6 +88,7 @@ Automatic PCB routing uses the free program [Freerouting](https://github.com/fre
 ## Privacy
 
 - API keys and chats stay on your computer. Keys added in Settings are encrypted by Windows.
+- Once a day the program looks at its download page on GitHub for a newer version. It sends nothing about you, installs nothing by itself, and can be switched off in **Settings**.
 - Your messages, and the contents of files the assistant reads, are sent to the AI service you chose. Do not give it files that must not leave your computer.
 - AI can make mistakes. Check important results yourself, especially circuits, calculations and files you will publish.
 

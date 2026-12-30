@@ -1,4 +1,4 @@
-﻿MY LITTLE CORTEX 6.0.2 - HOW TO INSTALL
+﻿MY LITTLE CORTEX 6.1.0 - HOW TO INSTALL
 =======================================
 
 YOU NEED
@@ -12,7 +12,7 @@ INSTALL
   1. Right-click the ZIP file and choose "Extract All".
      Do not run the installer from inside the ZIP.
   2. Open the extracted folder and double-click:
-         MyLittleCortex-Setup-6.0.2.exe
+         MyLittleCortex-Setup-6.1.0.exe
   3. Windows may show "Windows protected your PC", because the installer has no
      paid digital signature. If you got the file from Amirabbas himself, press
      "More info" and then "Run anyway".
