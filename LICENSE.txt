@@ -1,0 +1,13 @@
+My Little Cortex
+Copyright (c) 2026 Amirabbas Bagheri. All rights reserved.
+
+You may download, install and use this program free of charge, for private and for commercial work.
+You may share the unchanged installation file, free of charge, together with this text.
+
+You may not sell the program, publish a changed version of it, remove the name of its maker, or use its code in another
+product without prior written permission. The source code is not published.
+
+The program is provided "as is", without warranty of any kind. It can change files and run commands on your computer after
+you allow it; check important results yourself. To the extent the law permits, the maker is not liable for damage or lost data.
+
+Third-party packages in this program keep their own licences; see THIRD-PARTY-NOTICES.txt.

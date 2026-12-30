@@ -1,0 +1,51 @@
+﻿MY LITTLE CORTEX 6.0.2 - HOW TO INSTALL
+=======================================
+
+YOU NEED
+  - Windows 10 (version 1809 or newer) or Windows 11, 64-bit
+  - About 500 MB of free space
+  - An internet connection
+  - An API key from one of these services: AvalAI, Hormoz, Anthropic, OpenAI or Groq
+    (you can get it after installing; Groq has a free plan)
+
+INSTALL
+  1. Right-click the ZIP file and choose "Extract All".
+     Do not run the installer from inside the ZIP.
+  2. Open the extracted folder and double-click:
+         MyLittleCortex-Setup-6.0.2.exe
+  3. Windows may show "Windows protected your PC", because the installer has no
+     paid digital signature. If you got the file from Amirabbas himself, press
+     "More info" and then "Run anyway".
+  4. Keep "Create a desktop shortcut" ticked if you want an icon, then press
+     Next and Install. Administrator rights are not needed.
+     Only My Little Cortex is installed; no Python, Blender, KiCad or VS Code.
+  5. Press Finish. The program opens.
+
+FIRST START
+  1. Open Settings.
+  2. Next to a service press "Get a key" and create a key on its website.
+  3. Press "Add", paste the key and save it.
+  4. Press "Test" to check the key.
+  5. Go back to the home page and write your first request.
+
+UPDATING FROM "MY LITTLE CODEX"
+  My Little Cortex is the new name of My Little Codex. Finish the running task,
+  then run the new installer. It closes the old version and replaces it.
+  Your chats, keys and settings are kept.
+  If you use it in VS Code, close and reopen VS Code once afterwards.
+
+IF SOMETHING GOES WRONG
+  - The window does not open or stays empty: install "Microsoft Edge WebView2
+    Runtime" from Microsoft's website and start the program again.
+  - No answer from the assistant: check the internet connection and test the key
+    in Settings.
+  - KiCad, Blender or another tool is "Not found": install that program first,
+    then look at the Tools page again.
+
+UNINSTALL
+  Windows Settings > Apps > Installed apps > My Little Cortex > Uninstall
+  Chats and settings stay in the folder .my_agent_v2 in your user folder.
+  Delete that folder too if you want to remove your data.
+
+
+Design by Amirabbas
