@@ -1,4 +1,4 @@
-﻿MY LITTLE CORTEX 6.1.0 - HOW TO INSTALL
+﻿MY LITTLE CORTEX 6.1.1 - HOW TO INSTALL
 =======================================
 
 YOU NEED
@@ -12,7 +12,7 @@ INSTALL
   1. Right-click the ZIP file and choose "Extract All".
      Do not run the installer from inside the ZIP.
   2. Open the extracted folder and double-click:
-         MyLittleCortex-Setup-6.1.0.exe
+         MyLittleCortex-Setup-6.1.1.exe
   3. Windows may show "Windows protected your PC", because the installer has no
      paid digital signature. If you got the file from Amirabbas himself, press
      "More info" and then "Run anyway".
@@ -39,8 +39,8 @@ IF SOMETHING GOES WRONG
     Runtime" from Microsoft's website and start the program again.
   - No answer from the assistant: check the internet connection and test the key
     in Settings.
-  - KiCad, Blender or another tool is "Not found": install that program first,
-    then look at the Tools page again.
+  - KiCad (7 or newer), Blender or VS Code is "Not found" although it is installed:
+    press "It is installed; show where" on the Tools page and choose its shortcut.
 
 UNINSTALL
   Windows Settings > Apps > Installed apps > My Little Cortex > Uninstall
